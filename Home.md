@@ -19,6 +19,10 @@
 - [Cloud Storage](#cloud-storage)
 - [YouTube Upload](#youtube-upload)
 
+## 아키텍처
+![image](https://github.com/user-attachments/assets/faa91f53-d525-4153-af21-d27a20d08179)
+
+
 ## Kafka Producer
 ### Video Stream
 ### Live Chatting API

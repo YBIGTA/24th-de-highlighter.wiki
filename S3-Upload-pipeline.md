@@ -25,6 +25,9 @@
 ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0256c4b4-dd6b-484e-b9d4-25cd4c382807/99d1a66a-7d2f-4deb-b75c-28dff5b5dc59/image.png)
 
 AWS 컴퓨팅 서비스에서 실행되는 애플리케이션을 선택한 후 발급한다.
+
+### S3 upload pipeline code
+
 ```
 # 생성된 Mp4와 제목이 존재할 때 AWS S3에 업로드
 
@@ -49,6 +52,11 @@ def upload_file(file_name, bucket, object_name=None):
     return True
 ```
 
+- Boto3 라이브러리를 사용하였다.
+- accesskey등 민감 정보의 경우 .env 파일에 저장하여,  불러온다.
+
+### ts to mp4 변환 함수
+
 ```python
 def ts_to_mp4(ts_path,mp4_path):
 
@@ -62,5 +70,4 @@ def ts_to_mp4(ts_path,mp4_path):
     return True
 ```
 
-
-
+- ffmpeg 라이브러리를 활용하였다.

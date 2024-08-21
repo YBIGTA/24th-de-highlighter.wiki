@@ -1,7 +1,7 @@
 ### 목표
 
-- youtube 업로드에 사용되는 S3버킷에  parsing된 video를 저장하는 파이프라인 제작
-- 원본 .ts를 .mp4 확장자로 변환하는 함수 성생하기
+- youtube 업로드에 사용되는 S3버킷에  parsing된 video를 저장하는 함수생성
+- 원본 .ts를 .mp4 확장자로 변환하는 함수 생성하기
 
 ### 사용한 라이브러리
 
@@ -25,3 +25,42 @@
 ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/0256c4b4-dd6b-484e-b9d4-25cd4c382807/99d1a66a-7d2f-4deb-b75c-28dff5b5dc59/image.png)
 
 AWS 컴퓨팅 서비스에서 실행되는 애플리케이션을 선택한 후 발급한다.
+```
+# 생성된 Mp4와 제목이 존재할 때 AWS S3에 업로드
+
+# .env 파일 로드
+load_dotenv()
+
+# 환경 변수 불러오기
+AWS_ACCESS_KEY_ID = os.getenv('AWS_ACCESS_KEY_ID')
+AWS_SECRET_ACCESS_KEY = os.getenv('AWS_SECRET_ACCESS_KEY')
+AWS_DEFAULT_REGION = os.getenv('AWS_DEFAULT_REGION') # TODO 사용 안 할 경우 삭제하기
+
+def upload_file(file_name, bucket, object_name=None):
+    # AWS S3 엑세스 키를 가져온다.
+
+    # boto3 라이브러리로 s3에 mp4 파일 업로드 
+    s3_client = boto3.client('s3', aws_access_key_id=AWS_ACCESS_KEY_ID, aws_secret_access_key=AWS_SECRET_ACCESS_KEY)
+    try:
+        response = s3_client.upload_file(file_name, bucket, object_name)
+    except ClientError as e:
+        logging.error(e)
+        return False
+    return True
+```
+
+```python
+def ts_to_mp4(ts_path,mp4_path):
+
+    ffmpeg_cmd = f"ffmpeg -i {ts_path} -c copy {mp4_path}"
+    command1 = shlex.split(ffmpeg_cmd)
+    try:
+        response=subprocess.run(command1, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    except OSError as e:
+        logging.error(e)
+        return False
+    return True
+```
+
+
+

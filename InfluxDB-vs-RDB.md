@@ -1,5 +1,4 @@
-# InfluxDB vs RDB
-| Database | Databse |
+| Database | Database |
 | --- | --- |
 | Table | Measurement |
 | Column | Key |

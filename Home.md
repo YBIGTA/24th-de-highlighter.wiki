@@ -3,7 +3,7 @@
 </div>
 
 ## 목차
-- [아키텍처](#아키텍처)
+- [Architecture](#architecture)
 - [Kafka Producer](#kafka-producer)
   - [Video Stream](#video-stream)
   - [Live Chatting API](#live-chatting-api)
@@ -19,8 +19,8 @@
 - [Cloud Storage](#cloud-storage)
 - [YouTube Upload](#youtube-upload)
 
-## 아키텍처
-![image](https://github.com/user-attachments/assets/faa91f53-d525-4153-af21-d27a20d08179)
+## Architecture
+![image](https://raw.githubusercontent.com/YBIGTA/24th-de-highlighter/ec01923f135d5b927a3a0d43e73fe16f5f06eefe/assets/overview.svg)
 
 
 ## Kafka Producer

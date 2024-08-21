@@ -3,6 +3,8 @@
 </div>
 
 ## 목차
+- [아키텍처](#아키텍처)
+
 - [Kafka Producer](#kafka-producer)
   - [Video Stream](#비디오-스트림)
   - [Live Chatting API](#라이브-채팅)
@@ -17,6 +19,10 @@
 - [영상 구간 추출](#영상-구간-추출)
 - [클라우드 저장소](#클라우드-저장소)
 - [유튜브 자동 업로드](#유튜브-자동-업로드)
+
+## 아키텍처
+<img width="1413" alt="Screenshot 2024-08-21 at 3 41 30 PM" src="https://github.com/user-attachments/assets/18c53ff2-aa05-4909-8821-25e770b25ec5">
+
 
 ## Kafka Producer
 ### 비디오 스트림

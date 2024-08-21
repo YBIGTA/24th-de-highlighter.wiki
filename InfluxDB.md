@@ -11,7 +11,6 @@ AMI (Amazon Machine Image):
 - `기존 보안 그룹 선택` $\rightarrow$ DE 세션에 썼던 보안 그룹 (나중에 수정해줘야됨)
 
 - 또는, `보안 그룹 생성
-> <img src="https://github.com/user-attachments/assets/01b92227-9ca1-4742-9d09-d5fb09de3120" width="80%" />
     ![image](https://github.com/user-attachments/assets/01b92227-9ca1-4742-9d09-d5fb09de3120)
 
 스토리지 구성:

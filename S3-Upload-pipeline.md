@@ -26,7 +26,7 @@
 
 AWS 컴퓨팅 서비스에서 실행되는 애플리케이션을 선택한 후 발급한다.
 
-### S3 upload pipeline code
+### S3 upload 함수
 
 ```
 # 생성된 Mp4와 제목이 존재할 때 AWS S3에 업로드

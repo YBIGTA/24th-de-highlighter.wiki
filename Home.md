@@ -2,10 +2,9 @@
 <img width="1364" alt="logo" src="https://github.com/user-attachments/assets/13f94979-4260-4f2d-91d7-21de485d55ff" />
 </div>
 
-![image](https://raw.githubusercontent.com/YBIGTA/24th-de-highlighter/ec01923f135d5b927a3a0d43e73fe16f5f06eefe/assets/overview.svg)
-
 ## 목차
-- [Architecture](#architecture)
+<img src="https://raw.githubusercontent.com/YBIGTA/24th-de-highlighter/ec01923f135d5b927a3a0d43e73fe16f5f06eefe/assets/overview.svg" alt="overview" width="800" />
+
 - [Kafka Producer](#kafka-producer)
   - [Video Stream](#video-stream)
   - [Live Chatting API](#live-chatting-api)
@@ -20,10 +19,6 @@
 - [Video Range Extractor](#video-range-extractor)
 - [Cloud Storage](#cloud-storage)
 - [YouTube Upload](#youtube-upload)
-
-## Architecture
-
-
 
 ## Kafka Producer
 ### Video Stream

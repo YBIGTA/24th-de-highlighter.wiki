@@ -6,7 +6,7 @@
 
 ### 왜 Batch process?
 
-- 영상+Timestamp를 함께 맞춰야, 적절한 range를 설정해지고  숏폼형태 변환이 가능하다.
+- 영상+Timestamp를 함께 맞춰야, 적절한 range가 설정되고 숏폼형태로 제작이 가능하다.
 - 추가로, 위스퍼모델을 활용하여 binary to audio를 하려했다. 이유는  그래서, 실시간으로 방영되는 영상을 적재하여 인프런스용을 활용해야 했다. 그렇기 때문에 batch process가 맞다고 판단했다.
 
 ### Time stamp가 왜 필요?

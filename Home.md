@@ -11,7 +11,7 @@
 - [Kafka Broker](#kafka-broker)
 - [Kafka Consumer](#kafka-consumer)
   - [Spark](#spark)
-  - [Database](#database)
+  - [Data Preprocessor](#data-preprocessor)
 - [InfluxDB](#InfluxDB)
   - [Video Binary](#video-binary)
   - [Video Script](#video-script)
@@ -33,7 +33,7 @@
 
 ## Kafka Consumer
 ### Spark
-### Database
+### Data Preprocessor
 
 ## InfluxDB
 ### Video Binary

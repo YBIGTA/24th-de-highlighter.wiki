@@ -1,29 +1,5 @@
 ![image](https://raw.githubusercontent.com/YBIGTA/24th-de-highlighter/98b1479d175322fc6ab2c611853360c12e135b20/assets/overview.svg)
 
-## 목차
-- [Architecture](#architecture)
-- [Kafka Producer](#kafka-producer)
-  - [Video Stream](#video-stream)
-  - [Live Chatting API](#live-chatting-api)
-- [Kafka Streams](#Kafka-Streams)
-- [Kafka Broker](#kafka-broker)
-- [Kafka Consumer](#kafka-consumer)
-  - [Spark](#spark)
-  - [Data Preprocessor](#data-preprocessor)
-- [InfluxDB](#InfluxDB)
-  - [Video Binary](#video-binary)
-  - [Video Script](#video-script)
-- [Video Range Extractor](#video-range-extractor)
-  - [GPT API](#gpt-api)
-  - [영상 저장](#영상-저장)
-  - [S3 업로드](#s3-업로드)
-- [Cloud Storage](#cloud-storage)
-- [YouTube Upload](#youtube-upload)
-
-## Architecture
-
-
-
 ## 1. Kafka Producer
 ### 1.1 Video Stream
 ### 1.2 Live Chatting API

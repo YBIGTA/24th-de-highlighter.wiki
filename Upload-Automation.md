@@ -79,10 +79,14 @@ json 파일형식
 # 2. AWS Secret Manager
 - 인증 자동화를 위해 1단계에서 발급받은 **client_secret.json** 파일과 **갱신토큰 json 파일** 2가지를 secret manager으로 관리
 - lambda함수에서 호출됨
+<img src="https://github.com/user-attachments/assets/175bf0d9-a2f0-4a3a-bb0c-d0698acab9f4" width="500"/>
+
 
 # 3. S3 버킷 생성
 - MP4 저장할 스토리지 생성
 - 람다 함수의 트리거
+<img src="https://github.com/user-attachments/assets/d3b8080a-9afb-49ee-8bff-acb3ab782771" width="500"/>
+
 
 # 3. Lambda Function
 ### 1. **S3 이벤트 처리**

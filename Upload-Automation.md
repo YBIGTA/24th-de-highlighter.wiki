@@ -4,8 +4,8 @@
 
 
 💓 동영상 댓글 등의 정보를 얻는 것과 달리, API로 동영상을 업로드하거나 특정 채널의 통계 정보를 얻고 싶을 때는 **채널 권한**이 필요합니다.
-(https://console.cloud.google.com/apis/credentials?hl=ko)
 
+https://console.cloud.google.com/apis/credentials?hl=ko
 1. 위 google cloud 들어가서 프로젝트 만들기 및 API 서비스 선택
 2. OAuth 클라이언트 생성하고 json 파일 생성
 3. 발급받은 id와 secret 잘 넣어주기

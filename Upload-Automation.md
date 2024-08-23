@@ -1,13 +1,11 @@
 # 1. Google OAuth2.0
 
-## Youtube 채널 권한 부여받기
+## 1-1. Youtube 채널 권한 부여받기
 
-<aside>
-💓 동영상 댓글 등의 정보를 얻는 것과 달리, API로 동영상을 업로드하거나 특정 채널의 통계 정보를 얻고 싶을 때는 **채널 권한이** 필요하며 개인 인증이 필요한 기능을 위해선 위에 작성된 API Key 방식이 아닌 다른 접근 필요합니다.
 
-</aside>
+💓 동영상 댓글 등의 정보를 얻는 것과 달리, API로 동영상을 업로드하거나 특정 채널의 통계 정보를 얻고 싶을 때는 **채널 권한**이 필요하며 개인 인증이 필요한 기능을 위해선 위에 작성된 API Key 방식이 아닌 다른 접근 필요합니다.
 
-[](https://console.cloud.google.com/apis/credentials?hl=ko)
+(https://console.cloud.google.com/apis/credentials?hl=ko)
 
 1. 위 google cloud 들어가서 프로젝트 만들기 및 API 서비스 선택
 2. OAuth 클라이언트 생성하고 json 파일 생성
@@ -28,12 +26,8 @@
 
 ```
 
-## 갱신 토큰 획득하기
-
-<aside>
+## 1-2. 갱신 토큰 획득하기
 ✅ **보안상의 이유**로 인해 최초 1회는 수동 인증이 필요합니다. OAuth 2.0 인증 프로세스는 사용자의 명시적인 승인을 요구하며, 이는 사용자 동의 없이 자동으로 수행할 수 없습니다. 따라서 대부분의 경우에는 **최초 1회 수동 인증**을 수행한 후, **갱신 토큰**을 획득하고, 이를 사용하여 자동으로 인증을 갱신하는 방법을 사용하는 것이 일반적입니다.
-
-</aside>
 
 갱신토큰이 없다면, 최초 1회 수동 인증진행하고 갱신 토큰 발급받는 코드 (람다함수에 포함되어 있지만, 완전한 자동화를 위해서는 미리 코드를 돌리고 갱신 토큰을 획득해서 secret manager에 올려놓아야함)
 
@@ -78,20 +72,20 @@ json 파일형식
   ....
 }
 ```
+## 1-3. Youtube API 사용설정
+- [YouTube Data API v3](https://console.cloud.google.com/apis/library/youtube.googleapis.com?project=de-highlight-upload&pli=1) 
+- 해당 링크에서 업로드를 위한 API 사용설정 해주어야한다.
 
 
 # 2. AWS Secret Manager
-
 - 인증 자동화를 위해 1단계에서 발급받은 **client_secret.json** 파일과 **갱신토큰 json 파일** 2가지를 secret manager으로 관리
 - lambda함수에서 호출됨
 
 # 3. S3 버킷 생성
-
 - MP4 저장할 스토리지 생성
 - 람다 함수의 트리거
 
 # 3. Lambda Function
-
 ### 1. **S3 이벤트 처리**
 
 - Lambda 함수가 S3 버킷에 파일이 업로드될 때마다 자동으로 호출된다.
@@ -124,5 +118,4 @@ json 파일형식
 
 
 ## 참고자료
-
 [동영상 업로드  |  YouTube Data API  |  Google for Developers](https://developers.google.com/youtube/v3/guides/uploading_a_video?hl=ko)

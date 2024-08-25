@@ -15,6 +15,7 @@ Streamlink를 사용하여 유튜브 라이브 영상으로부터 바이너리�
 
 ## 4. Kafka Consumer
 ### 4.1 Spark
+Kafka에서 비디오 바이너리 데이터를 실시간으로 수신하여 Spark에 저장한다. Spark Streaming의 Window를 사용하여 30초 동안 모인 영상 바이너리 데이터를 mp4로 변환하고 whisper를 사용하여 영상의 스크립트를 추출한다. 추출된 텍스트는 InfluxDB에 적재된다.
 ### 4.2 Data Preprocessor
 Kafka에서 비디오 바이너리 데이터를 실시간으로 수신하고, 해당 데이터를 InfluxDB에 저장하기 위해 형식을 변환한다. 이 과정의 세부적인 단계는 다음과 같다.
 1. **Kafka Consumer 설정**: confluent_kafka 라이브러리를 사용하여 Kafka Consumer를 설정한다. 설정된 Consumer는 특정 Topic (Video Stream)에 대해 데이터를 실시간으로 가져온다.

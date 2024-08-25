@@ -1,6 +1,3 @@
-> 💡 kafka topic에 있는 video binary를 배치로 가져와 stt 진행하여 influxdb에 text를 적재
-
-
 ## 요약
 1. **Kafka topic에 적재된 video binary를 spark에 저장**
 2. **spark window를 사용하여 30초 분량의 binary를 적재하고 이를 배치 단위로 전처리**

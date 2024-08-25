@@ -1,5 +1,3 @@
-# Spark Streaming
-
 > 💡 kafka topic에 있는 video binary를 배치로 가져와 stt 진행하여 influxdb에 text를 적재
 
 
